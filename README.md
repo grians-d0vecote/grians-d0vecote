@@ -7,7 +7,7 @@
         ﹙ . . ⋯✧⋯ . . ﹚
 <br> 
         <br>  names ; Grian, Xelqua, etc. the name of whatever pony we're using also works fine.
-        <br> he /hymn /emyn /feather , etc ✧ masc/neu or nonhuman terms 
+        <br> he /hymn /emyn /feather , etc ✧ masc or nonhuman terms 
      <br> nonhuman ✧ autism, osdd +
         <br> <sub> . .  prn.cc for an extended list of names/pronouns + terms . . strawpage being remade . . </sub>
      <br>
